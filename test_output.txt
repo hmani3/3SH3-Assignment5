@@ -1,0 +1,33 @@
+Filesystem initialized with 64 blocks of 1024 bytes each.
+
+Root Directory Listing (0 files):
+
+Free Blocks (64): [0] -> [1] -> [2] -> [3] -> [4] -> [5] -> [6] -> [7] -> [8] -> [9] -> [10] -> [11] -> [12] -> [13] -> [14] -> [15] -> [16] -> [17] -> [18] -> [19] -> [20] -> [21] -> [22] -> [23] -> [24] -> [25] -> [26] -> [27] -> [28] -> [29] -> [30] -> [31] -> [32] -> [33] -> [34] -> [35] -> [36] -> [37] -> [38] -> [39] -> [40] -> [41] -> [42] -> [43] -> [44] -> [45] -> [46] -> [47] -> [48] -> [49] -> [50] -> [51] -> [52] -> [53] -> [54] -> [55] -> [56] -> [57] -> [58] -> [59] -> [60] -> [61] -> [62] -> [63] -> NULL
+File 'alpha.txt' created with 3 data blocks + 1 index block (FIBID=0).
+File 'beta.txt' created with 5 data blocks + 1 index block (FIBID=1).
+File 'gamma.txt' created with 2 data blocks + 1 index block (FIBID=2).
+
+Root Directory Listing (3 files):
+alpha.txt | 3072 bytes | 3 data blocks | FIBID=0
+beta.txt  | 5120 bytes | 5 data blocks | FIBID=1
+gamma.txt | 1500 bytes | 2 data blocks | FIBID=2
+
+Free Blocks (51): [13] -> [14] -> [15] -> [16] -> [17] -> [18] -> [19] -> [20] -> [21] -> [22] -> [23] -> [24] -> [25] -> [26] -> [27] -> [28] -> [29] -> [30] -> [31] -> [32] -> [33] -> [34] -> [35] -> [36] -> [37] -> [38] -> [39] -> [40] -> [41] -> [42] -> [43] -> [44] -> [45] -> [46] -> [47] -> [48] -> [49] -> [50] -> [51] -> [52] -> [53] -> [54] -> [55] -> [56] -> [57] -> [58] -> [59] -> [60] -> [61] -> [62] -> [63] -> NULL
+A file with name `alpha.txt` already exists
+No file with name `nonexistent.txt` was found
+Not enough blocks available, 65 required and 13/64 in use
+File 'beta.txt' deleted.
+
+Root Directory Listing (2 files):
+alpha.txt | 3072 bytes | 3 data blocks | FIBID=0
+gamma.txt | 1500 bytes | 2 data blocks | FIBID=2
+
+Free Blocks (57): [13] -> [14] -> [15] -> [16] -> [17] -> [18] -> [19] -> [20] -> [21] -> [22] -> [23] -> [24] -> [25] -> [26] -> [27] -> [28] -> [29] -> [30] -> [31] -> [32] -> [33] -> [34] -> [35] -> [36] -> [37] -> [38] -> [39] -> [40] -> [41] -> [42] -> [43] -> [44] -> [45] -> [46] -> [47] -> [48] -> [49] -> [50] -> [51] -> [52] -> [53] -> [54] -> [55] -> [56] -> [57] -> [58] -> [59] -> [60] -> [61] -> [62] -> [63] -> [5] -> [6] -> [7] -> [8] -> [9] -> [4] -> NULL
+File 'delta.txt' created with 2 data blocks + 1 index block (FIBID=3).
+
+Root Directory Listing (3 files):
+alpha.txt | 3072 bytes | 3 data blocks | FIBID=0
+gamma.txt | 1500 bytes | 2 data blocks | FIBID=2
+delta.txt | 2048 bytes | 2 data blocks | FIBID=3
+
+Free Blocks (54): [16] -> [17] -> [18] -> [19] -> [20] -> [21] -> [22] -> [23] -> [24] -> [25] -> [26] -> [27] -> [28] -> [29] -> [30] -> [31] -> [32] -> [33] -> [34] -> [35] -> [36] -> [37] -> [38] -> [39] -> [40] -> [41] -> [42] -> [43] -> [44] -> [45] -> [46] -> [47] -> [48] -> [49] -> [50] -> [51] -> [52] -> [53] -> [54] -> [55] -> [56] -> [57] -> [58] -> [59] -> [60] -> [61] -> [62] -> [63] -> [5] -> [6] -> [7] -> [8] -> [9] -> [4] -> NULL
