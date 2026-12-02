@@ -1,0 +1,21 @@
+# Compiled object files and static/shared libraries
+*.o
+*.a
+*.so
+*.out
+
+# Project executables
+fs_indexed
+fs_test
+a.out
+
+# Debugging and Valgrind artifacts
+*.dSYM/
+vgcore.*
+core
+
+# Editor and OS files
+.vscode/
+.DS_Store
+*~
+*.swp
